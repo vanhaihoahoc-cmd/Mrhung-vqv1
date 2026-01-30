@@ -1,0 +1,7 @@
+{
+  "name": "Mr Hung Vòng Quay Học Tập - V7",
+  "description": "An interactive study game featuring a customizable spinning wheel, millionaire-style quizzes, and educational content management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
